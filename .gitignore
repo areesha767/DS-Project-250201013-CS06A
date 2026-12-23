@@ -1,0 +1,7 @@
+*.exe
+*.o
+*.obj
+*.layout
+*.depend
+*.bak
+__pycache__/
