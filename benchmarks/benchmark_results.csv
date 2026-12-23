@@ -1,0 +1,97 @@
+records,structure,operation,ms
+10000,Dynamic Array,load,2.76912
+10000,Dynamic Array,insert,8.51449
+10000,Dynamic Array,search_hit,2.84774
+10000,Dynamic Array,search_miss,7.97949
+10000,Dynamic Array,update,2.55713
+10000,Dynamic Array,delete,2.63818
+10000,Dynamic Array,traversal,0.102865
+10000,Dynamic Array,mixed,43.2063
+10000,Linked List,load,1.47453
+10000,Linked List,insert,23.51
+10000,Linked List,search_hit,10.644
+10000,Linked List,search_miss,27.9792
+10000,Linked List,update,29.1891
+10000,Linked List,delete,28.5007
+10000,Linked List,traversal,0.5743
+10000,Linked List,mixed,202.045
+10000,BST,load,2.16374
+10000,BST,insert,0.353027
+10000,BST,search_hit,0.160156
+10000,BST,search_miss,0.10498
+10000,BST,update,0.208008
+10000,BST,delete,0.287842
+10000,BST,traversal,1.65861
+10000,BST,mixed,2.23299
+25000,Dynamic Array,load,7.41235
+25000,Dynamic Array,insert,44.4358
+25000,Dynamic Array,search_hit,8.16048
+25000,Dynamic Array,search_miss,47.0217
+25000,Dynamic Array,update,7.99398
+25000,Dynamic Array,delete,7.552
+25000,Dynamic Array,traversal,0.730957
+25000,Dynamic Array,mixed,252.485
+25000,Linked List,load,2.9742
+25000,Linked List,insert,111.634
+25000,Linked List,search_hit,37.1012
+25000,Linked List,search_miss,109.571
+25000,Linked List,update,149.391
+25000,Linked List,delete,140.08
+25000,Linked List,traversal,2.86816
+25000,Linked List,mixed,890.11
+25000,BST,load,6.43343
+25000,BST,insert,0.426514
+25000,BST,search_hit,0.238851
+25000,BST,search_miss,0.145915
+25000,BST,update,0.243815
+25000,BST,delete,0.364665
+25000,BST,traversal,8.42944
+25000,BST,mixed,3.0909
+50000,Dynamic Array,load,14.9989
+50000,Dynamic Array,insert,168.441
+50000,Dynamic Array,search_hit,54.9604
+50000,Dynamic Array,search_miss,168.712
+50000,Dynamic Array,update,55.2153
+50000,Dynamic Array,delete,55.9349
+50000,Dynamic Array,traversal,3.33659
+50000,Dynamic Array,mixed,1158.94
+50000,Linked List,load,5.87427
+50000,Linked List,insert,357.401
+50000,Linked List,search_hit,132.112
+50000,Linked List,search_miss,362.383
+50000,Linked List,update,429.629
+50000,Linked List,delete,418.283
+50000,Linked List,traversal,7.96134
+50000,Linked List,mixed,2782.48
+50000,BST,load,15.9777
+50000,BST,insert,0.513753
+50000,BST,search_hit,0.357015
+50000,BST,search_miss,0.253011
+50000,BST,update,0.328125
+50000,BST,delete,0.448486
+50000,BST,traversal,23.0723
+50000,BST,mixed,4.20304
+100000,Dynamic Array,load,33.787
+100000,Dynamic Array,insert,331.64
+100000,Dynamic Array,search_hit,150.359
+100000,Dynamic Array,search_miss,329.754
+100000,Dynamic Array,update,148.927
+100000,Dynamic Array,delete,150.153
+100000,Dynamic Array,traversal,6.34554
+100000,Dynamic Array,mixed,2402.01
+100000,Linked List,load,10.8112
+100000,Linked List,insert,746.365
+100000,Linked List,search_hit,349.559
+100000,Linked List,search_miss,775.421
+100000,Linked List,update,963.044
+100000,Linked List,delete,977.319
+100000,Linked List,traversal,15.7241
+100000,Linked List,mixed,5743.93
+100000,BST,load,51.5775
+100000,BST,insert,0.895752
+100000,BST,search_hit,0.578613
+100000,BST,search_miss,0.434001
+100000,BST,update,0.548665
+100000,BST,delete,0.704997
+100000,BST,traversal,58.65
+100000,BST,mixed,6.71777
