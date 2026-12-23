@@ -21,7 +21,6 @@ The same donor records are kept in all three structures. Option 12 selects which
 2. Open `src/main.cpp` in Dev-C++.
 3. Compile and run (F11).
 4. Keep the `data_scripts` and `benchmarks` folders beside the `src` folder.
-5. If Dev-C++ runs the program with `src` as its working folder, the code also checks the parent folder for these folders.
 
 
 ## Source files (src)
