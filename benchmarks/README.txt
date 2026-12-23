@@ -1,1 +1,1 @@
-Benchmark output CSV files are created here when option 14 or --benchmark is run.
+Benchmark output CSV files are created here when option 14 is selected or benchmark is run.
